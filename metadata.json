@@ -1,0 +1,6 @@
+{
+  "name": "Human Emotion Recognition",
+  "description": "Facial emotion recognition workspace with image upload, real-time webcam analysis, bounding box overlay, and emotion probability breakdown.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
